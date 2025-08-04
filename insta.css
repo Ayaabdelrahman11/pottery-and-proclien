@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: 'Tahoma', sans-serif;
+  background-color: #000;
+  color: white;
+  direction: rtl;
+}
+
+.app {
+  display: flex;
+}
+
+/* الشريط الجانبي */
+.sidebar {
+  width: 250px;
+  background-color: #000;
+  border-left: 1px solid #222;
+  padding: 20px;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.logo {
+  font-family: cursive;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin: 20px 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.more {
+  position: absolute;
+  bottom: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* المحتوى */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* الستوري */
+.stories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.story {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(#f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  border-radius: 50%;
+  color: white;
+  text-align: center;
+  line-height: 60px;
+  font-size: 12px;
+  border: 3px solid black;
+  font-weight: bold;
+}
+
+/* المنشور */
+.post {
+  background-color: #111;
+  border-radius: 10px;
+  max-width: 600px;
+  padding: 15px;
+}
+
+.post-header {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+.post-header .dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background-color: white;
+  border-radius: 50%;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+.post img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.post-caption {
+  font-size: 15px;
+  line-height: 2;
+  color: #ddd;
+  white-space: pre-line;
+}
